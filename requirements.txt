@@ -1,0 +1,9 @@
+# 基础演示版依赖
+ecdsa==0.18.0
+eth-keys==0.4.0
+eth-utils==2.3.1
+
+# 生产级专业库 (用于 crypto_wallet_pro.py)
+bitcoinlib>=0.6.14
+web3>=6.15.0
+eth-account>=0.10.0
